@@ -92,34 +92,6 @@ docs/                     预览图
 
 产物：`build/KaguyaSilent.jar`（只含代码，不含资产）。
 
-## 生成资产（需要自备原 mod 的 pck）
-
-```powershell
-# 1) 解包
-python tools/extract/pck.py <SilentSkinMod.pck> <extract-dir>
-
-# 2) 解出 atlas 与贴图
-python tools/extract/unwrap_atlases.py <extract-dir>
-python tools/extract/extract_pages_digest.py
-python tools/extract/map_skels.py
-
-# 3) 导出几何并烘焙（示例：战斗普通）
-node tools/render/dump_animation_frames.mjs <rig.spskel> <atlas> out.jsonl 24 "idle_loop,attack,attack_sovereign,cast,hurt,die,low_health_loop,shiv"
-python tools/render/build_rig_v3.py out.jsonl x <page.png> <out-dir> 0.30 1.0 25 yyyyyy 1 4 1.0
-```
-
-完整批量流程见 `tools/render/stage_kaguya.ps1` 与 `tools/render/stage_kaguya_select.py`。
-
-### 校验
-
-```powershell
-python tools/verify/verify_kaguya042.py
-java -cp "<game>/desktop-1.0.jar;build-validate" ValidateKaguyaPlayback <rig-dir>...
-```
-
-`ValidateKaguyaPlayback` 会真的用游戏自带的 Spine 运行库装载骨架并推进动画，
-检查每段动画确实会切换附件（即「不是一张静图」）。
-
 ## 已知限制
 
 - 逐帧烘焙本质上是「翻书动画」：帧率固定、不能像骨骼那样任意插值；
