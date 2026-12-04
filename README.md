@@ -7,7 +7,6 @@
 
 # 渡鸦疫医 · 杀戮尖塔 1 移植版
 
-> 一名渡鸦疫医，从尖塔 2 走进了尖塔 1。
 
 本仓库是 [KaguyaSilentRavenSkin](https://github.com/qbyoffice/KaguyaSilentRavenSkin)（杀戮尖塔 2）的**非官方尖塔 1 移植**的源码仓库：
 它把原 mod 的 Spine 立绘烘焙成尖塔 1 能读的「逐帧骨架」，替换选人界面、战斗、商店与营地立绘。
@@ -68,7 +67,7 @@ docs/                     预览图
 
 | 类 | 作用 |
 |---|---|
-| `KaguyaInit` | 模组入口、两个开关（R18 / 去面具）持久化、徽章 |
+| `KaguyaInit` | 模组入口、徽章 |
 | `KaguyaSkin` | 反射接入 Feminization 的皮肤切换列表 |
 | `KaguyaSelect` | 选人背景动画（解码线程 + 双缓冲 + 铺满屏幕） |
 | `KaguyaBattleRig` | 战斗骨架装载、Idle/低血/攻击/受击/死亡调度 |
@@ -102,6 +101,4 @@ docs/                     预览图
 ## 许可证
 
 - 代码：GPL-3.0（见 [LICENSE](LICENSE)），任何衍生作品须继续使用 GPL-3.0 并提供对应源码。
-- 美术：CC BY-NC 4.0（见 [LICENSE-ART](LICENSE-ART)），署名、非商业、禁止 AI 训练。
-
-本仓库与 Mega Crit、上游作者均无隶属关系；《Slay the Spire》相关权利归 Mega Crit 所有。
+- 美术：CC BY-NC 4.0（见 [LICENSE-ART](LICENSE-ART)），署名、非商业、禁止 AI 训练
