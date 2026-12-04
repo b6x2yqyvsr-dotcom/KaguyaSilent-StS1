@@ -1,0 +1,19 @@
+# 忽略构建产物与本机素材
+build/
+libs/
+*.class
+__pycache__/
+*.pyc
+
+# 美术资产不入库（CC BY-NC 4.0，且本仓库不重新分发）
+KaguyaSilent_assets/
+assets/
+*.pck
+*.zip
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# 本地工作目录
+output/
+stage*/
+*.jsonl
